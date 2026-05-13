@@ -50,5 +50,5 @@ If you find this code useful in your research, please consider citing our paper:
 }
 ```
 
-# Aknowledgement
+# Acknowledgement
 We thank the authors of [PFedRec](https://github.com/Zhangcx19/IJCAI-23-PFedRec) for providing the code of federated recommendation.
